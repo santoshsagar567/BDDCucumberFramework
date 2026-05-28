@@ -1,0 +1,81 @@
+[INFO ] 2026-05-28 18:56:23.683 [main] StepDef - Actual Page Title: OrangeHRM
+[INFO ] 2026-05-28 18:56:23.692 [main] StepDef - Expected Page Title: OrangeHRM
+[INFO ] 2026-05-28 18:56:23.705 [main] StepDef - Test Passed: Page Title matched!
+[INFO ] 2026-05-28 18:56:33.407 [main] StepDef - Fetched UserName : james123
+[INFO ] 2026-05-28 18:56:33.408 [main] StepDef - Expected UserName : james123
+[INFO ] 2026-05-28 18:56:33.410 [main] StepDef - Test Passed: Expected & Fetched UserName matched!
+[INFO ] 2026-05-28 18:56:42.363 [main] StepDef - Actual Page Title: OrangeHRM
+[INFO ] 2026-05-28 18:56:42.363 [main] StepDef - Expected Page Title: OrangeHRM
+[INFO ] 2026-05-28 18:56:42.364 [main] StepDef - Test Passed: Page Title matched!
+[INFO ] 2026-05-28 18:56:48.109 [main] StepDef - Fetched UserName : Admin
+[INFO ] 2026-05-28 18:56:48.109 [main] StepDef - Expected UserName : Admin
+[INFO ] 2026-05-28 18:56:48.110 [main] StepDef - Test Passed: Expected & Fetched UserName matched!
+[INFO ] 2026-05-28 18:58:45.466 [main] StepDef - Actual Page Title: OrangeHRM
+[INFO ] 2026-05-28 18:58:45.470 [main] StepDef - Expected Page Title: OrangeHRM
+[INFO ] 2026-05-28 18:58:45.474 [main] StepDef - Test Passed: Page Title matched!
+[INFO ] 2026-05-28 18:58:55.675 [main] StepDef - Fetched UserName : james123
+[INFO ] 2026-05-28 18:58:55.677 [main] StepDef - Expected UserName : james123
+[INFO ] 2026-05-28 18:58:55.677 [main] StepDef - Test Passed: Expected & Fetched UserName matched!
+[INFO ] 2026-05-28 18:59:05.648 [main] StepDef - Actual Page Title: OrangeHRM
+[INFO ] 2026-05-28 18:59:05.650 [main] StepDef - Expected Page Title: OrangeHRM
+[INFO ] 2026-05-28 18:59:05.650 [main] StepDef - Test Passed: Page Title matched!
+[INFO ] 2026-05-28 18:59:16.361 [main] StepDef - Fetched UserName : Admin
+[INFO ] 2026-05-28 18:59:16.361 [main] StepDef - Expected UserName : Admin
+[INFO ] 2026-05-28 18:59:16.361 [main] StepDef - Test Passed: Expected & Fetched UserName matched!
+[INFO ] 2026-05-28 20:04:39.127 [main] StepDef - UserName Entered: standard_user
+[INFO ] 2026-05-28 20:04:39.243 [main] StepDef - Password Entered: secret_sauce
+[INFO ] 2026-05-28 20:04:39.725 [main] StepDef - Actual Page Title: Swag Labs
+[INFO ] 2026-05-28 20:04:39.725 [main] StepDef - Expected Page Title: Swag Labs
+[INFO ] 2026-05-28 20:04:39.728 [main] StepDef - Test Passed: Page Title matched!
+[INFO ] 2026-05-28 20:04:40.070 [main] StepDef - Searching for Product: Sauce Labs Bolt T-Shirt
+[INFO ] 2026-05-28 20:04:40.331 [main] StepDef - Sauce Labs Bolt T-Shirt - added to Cart
+[INFO ] 2026-05-28 20:04:40.786 [main] StepDef - Test Passed: Product Name in Cart matched!
+[INFO ] 2026-05-28 20:04:41.181 [main] StepDef - Entered First Name : Santosh
+[INFO ] 2026-05-28 20:04:41.257 [main] StepDef - Entered Last Name : Sagar
+[INFO ] 2026-05-28 20:04:41.336 [main] StepDef - Entered Postal Code : 700315
+[INFO ] 2026-05-28 20:04:41.697 [main] StepDef - Test Passed: Checkout page Title verified!
+[INFO ] 2026-05-28 20:04:41.720 [main] StepDef - Test Passed: Product Name in Checkout page matched!
+[INFO ] 2026-05-28 20:04:41.763 [main] StepDef - Test Passed: Payment Info Displayed in Checkout page.
+[INFO ] 2026-05-28 20:04:41.793 [main] StepDef - Test Passed: Price Summary Displayed in Checkout page.
+[INFO ] 2026-05-28 20:04:42.242 [main] StepDef - Test Passed: Order confirmation message Displayed!
+[INFO ] 2026-05-28 20:17:33.106 [main] StepDef - Actual Page Title: OrangeHRM
+[INFO ] 2026-05-28 20:17:33.111 [main] StepDef - Expected Page Title: OrangeHRM
+[INFO ] 2026-05-28 20:17:33.118 [main] StepDef - Test Passed: Page Title matched!
+[INFO ] 2026-05-28 20:18:02.554 [main] StepDef - Actual Page Title: OrangeHRM
+[INFO ] 2026-05-28 20:18:02.555 [main] StepDef - Expected Page Title: OrangeHRM
+[INFO ] 2026-05-28 20:18:02.555 [main] StepDef - Test Passed: Page Title matched!
+[INFO ] 2026-05-28 20:18:08.749 [main] StepDef - Fetched UserName : Admin
+[INFO ] 2026-05-28 20:18:08.749 [main] StepDef - Expected UserName : Admin
+[INFO ] 2026-05-28 20:18:08.750 [main] StepDef - Test Passed: Expected & Fetched UserName matched!
+[INFO ] 2026-05-29 00:08:01.848 [main] StepDef - UserName Entered: standard_user
+[INFO ] 2026-05-29 00:08:01.931 [main] StepDef - Password Entered: secret_sauce
+[INFO ] 2026-05-29 00:08:02.397 [main] StepDef - Actual Page Title: Swag Labs
+[INFO ] 2026-05-29 00:08:02.397 [main] StepDef - Expected Page Title: Swag Labs
+[INFO ] 2026-05-29 00:08:02.400 [main] StepDef - Test Passed: Page Title matched!
+[INFO ] 2026-05-29 00:08:02.756 [main] StepDef - Searching for Product: Sauce Labs Bolt T-Shirt
+[INFO ] 2026-05-29 00:08:03.058 [main] StepDef - Sauce Labs Bolt T-Shirt - added to Cart
+[INFO ] 2026-05-29 00:08:03.571 [main] StepDef - Test Passed: Product Name in Cart matched!
+[INFO ] 2026-05-29 00:08:04.152 [main] StepDef - Entered First Name : Santosh
+[INFO ] 2026-05-29 00:08:04.253 [main] StepDef - Entered Last Name : Sagar
+[INFO ] 2026-05-29 00:08:04.364 [main] StepDef - Entered Postal Code : 700315
+[INFO ] 2026-05-29 00:08:04.973 [main] StepDef - Test Passed: Checkout page Title verified!
+[INFO ] 2026-05-29 00:08:04.997 [main] StepDef - Test Passed: Product Name in Checkout page matched!
+[INFO ] 2026-05-29 00:08:05.039 [main] StepDef - Test Passed: Payment Info Displayed in Checkout page.
+[INFO ] 2026-05-29 00:08:05.068 [main] StepDef - Test Passed: Price Summary Displayed in Checkout page.
+[INFO ] 2026-05-29 00:08:05.440 [main] StepDef - Test Passed: Order confirmation message Displayed!
+[INFO ] 2026-05-29 00:14:53.442 [main] StepDef - UserName Entered: standard_user
+[INFO ] 2026-05-29 00:14:53.547 [main] StepDef - Password Entered: secret_sauce
+[INFO ] 2026-05-29 00:14:53.930 [main] StepDef - Actual Page Title: Swag Labs
+[INFO ] 2026-05-29 00:14:53.930 [main] StepDef - Expected Page Title: Swag Labs
+[INFO ] 2026-05-29 00:14:53.932 [main] StepDef - Test Passed: Page Title matched!
+[INFO ] 2026-05-29 00:14:54.101 [main] StepDef - Searching for Product: Sauce Labs Bolt T-Shirt
+[INFO ] 2026-05-29 00:14:54.264 [main] StepDef - Sauce Labs Bolt T-Shirt - added to Cart
+[INFO ] 2026-05-29 00:14:54.555 [main] StepDef - Test Passed: Product Name in Cart matched!
+[INFO ] 2026-05-29 00:14:54.866 [main] StepDef - Entered First Name : Santosh
+[INFO ] 2026-05-29 00:14:54.938 [main] StepDef - Entered Last Name : Sagar
+[INFO ] 2026-05-29 00:14:55.013 [main] StepDef - Entered Postal Code : 700315
+[INFO ] 2026-05-29 00:14:55.261 [main] StepDef - Test Passed: Checkout page Title verified!
+[INFO ] 2026-05-29 00:14:55.279 [main] StepDef - Test Passed: Product Name in Checkout page matched!
+[INFO ] 2026-05-29 00:14:55.311 [main] StepDef - Test Passed: Payment Info Displayed in Checkout page.
+[INFO ] 2026-05-29 00:14:55.334 [main] StepDef - Test Passed: Price Summary Displayed in Checkout page.
+[INFO ] 2026-05-29 00:14:55.525 [main] StepDef - Test Passed: Order confirmation message Displayed!

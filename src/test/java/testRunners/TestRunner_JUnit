@@ -1,0 +1,23 @@
+package testRunners;  // matches your folder name
+
+//import org.junit.platform.suite.api.ConfigurationParameter;
+
+//import org.junit.platform.suite.api.IncludeEngines;
+//import org.junit.platform.suite.api.SelectClasspathResource;
+//import org.junit.platform.suite.api.Suite;
+
+//import static io.cucumber.junit.platform.engine.Constants.*;
+
+@Suite
+@IncludeEngines("cucumber")
+@SelectClasspathResource("Features")  // matches folder in resources
+@ConfigurationParameter(key = GLUE_PROPERTY_NAME, value = "StepDefinition")  // matches your package
+@ConfigurationParameter(key = PLUGIN_PROPERTY_NAME, value = "pretty, html:target/cucumber-reports/report.html")
+//@ConfigurationParameter(key = FEATURES_PROPERTY_NAME, value = "src/test/resources/Features/OrangeHRM_Admin.feature")  // point to specific file
+@ConfigurationParameter(key = FEATURES_PROPERTY_NAME, value = "src/test/resources/Features/SauceDemo_Checkout.feature")
+
+public class TestRunner {
+	
+	
+    /* Empty */
+}

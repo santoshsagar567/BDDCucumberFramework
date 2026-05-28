@@ -1,0 +1,11 @@
+PageObjects\SauceDemo_CheckoutPage.class
+Utilities\ReadConfig.class
+testRunners\TestRunner.class
+PageObjects\OrangeHRM_LoginPage.class
+PageObjects\SauceDemo_ShopCartPage.class
+StepDefinition\BaseClass.class
+StepDefinition\StepDef.class
+PageObjects\nopcommerce_LoginPage.class
+PageObjects\SauceDemo_ProductPage.class
+PageObjects\OrangeHRM_AdminMenu.class
+PageObjects\SauceDemo_LoginPage.class
